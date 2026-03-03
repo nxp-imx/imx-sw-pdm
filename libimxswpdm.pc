@@ -1,0 +1,11 @@
+prefix=/usr
+exec_prefix=/usr
+bindir=/usr/bin
+libdir=/usr/lib
+includedir=/usr/include/imx-mm/audio-codec/swpdm
+
+Name: NXP SIMD PDM to PCM
+Description: NXP PDM to PCM software decimation
+Version: 1.0.3
+Libs: -L${libdir} -limxswpdm -lstdc++ -lm
+Cflags: -I${includedir}
