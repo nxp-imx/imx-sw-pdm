@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-03-13T07:10:48Z",
+    "created": "2026-06-02T02:50:57Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.26"
   },
-  "name": "imx-sw-pdm-main",
+  "name": "imx-sw-pdm-lf-6.18.20-2.0.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/0ef36be6-6409-4190-a449-931b620cf89c",
+  "documentNamespace": "https://nxp.com/spdx/aa7e0845-2e82-4073-bd2a-0f86659926e2",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-0ef36be6-6409-4190-a449-931b620cf89c",
+      "SPDXID": "SPDXRef-package-aa7e0845-2e82-4073-bd2a-0f86659926e2",
       "name": "imx-sw-pdm",
-      "versionInfo": "main",
-      "licenseConcluded": "(BSD-3-Clause)",
-      "licenseDeclared": "(BSD-3-Clause)",
-      "downloadLocation": "https://github.com/nxp-imx/imx-sw-pdm",
+      "versionInfo": "lf-6.18.20-2.0.0",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "https://github.com/nxp-imx/imx-sw-pdm -b lf-6.18.20-2.0.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-0ef36be6-6409-4190-a449-931b620cf89c"
+      "relatedSpdxElement": "SPDXRef-package-aa7e0845-2e82-4073-bd2a-0f86659926e2"
     }
   ]
 }
